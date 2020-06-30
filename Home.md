@@ -8,3 +8,7 @@ Chats is a Bukkit/Spigot Plugin that provides a channel based Minecraft chat, wi
 * Prefix/Suffix/Group Support (Requires [Vault](https://www.spigotmc.org/resources/vault.34315/))
 * Private Conversations
 * Social-Spying of Conversations
+
+## Pages
+* [Home](https://github.com/G4meMas0n/Chats/wiki)
+* [Configurations](https://github.com/G4meMas0n/Chats/wiki/Configurations)
