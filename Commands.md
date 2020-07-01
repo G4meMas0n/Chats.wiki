@@ -1,7 +1,7 @@
 Command Shortcuts:
-* [General Commands](https://github.com/G4meMas0n/Chats/wiki/Commands#general-commands)
-* [Channel Commands](https://github.com/G4meMas0n/Chats/wiki/Commands#channel-commands)
-* [Player Commands](https://github.com/G4meMas0n/Chats/wiki/Commands#player-chatter-commands)
+* [General Commands](https://github.com/G4meMas0n/Chats/wiki/Commands#general-commands-top)
+* [Channel Commands](https://github.com/G4meMas0n/Chats/wiki/Commands#channel-commands-top)
+* [Player Commands](https://github.com/G4meMas0n/Chats/wiki/Commands#player-chatter-commands-top)
 <br>
 
 _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are required._
