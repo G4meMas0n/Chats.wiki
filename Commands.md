@@ -1,3 +1,6 @@
+* [General Commands](https://github.com/G4meMas0n/Chats/wiki/Commands/general-commands)
+* [Player (Chatter) Commands](https://github.com/G4meMas0n/Chats/wiki/Commands/player-chatter-commands)
+
 ## General Commands
 
 ```
