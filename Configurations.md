@@ -1,14 +1,14 @@
 Chats uses, like many other Plugins, various storage files in the YAML Format ([YAML Ain't Markup Language](http://yaml.org/), Version 1.1) to store persistent data. This includes:
 
-* [Plugin Configuration File](https://github.com/G4meMas0n/Chats/wiki/Configurations#plugin-configuration-file)
-* [Channel Configuration Files](https://github.com/G4meMas0n/Chats/wiki/Configurations#channel-configuration-files)
-* [Chatter Configuration Files](https://github.com/G4meMas0n/Chats/wiki/Configurations#chatter-configuration-files)
+* [Plugin Configuration File](https://github.com/G4meMas0n/Chats/wiki/Configurations#plugin-configuration-file-top)
+* [Channel Configuration Files](https://github.com/G4meMas0n/Chats/wiki/Configurations#channel-configuration-files-top)
+* [Chatter Configuration Files](https://github.com/G4meMas0n/Chats/wiki/Configurations#chatter-configuration-files-top)
 
 It's important that you do not break the formatting while you are editing these storage files.<br/>
 
 _For a simple Yaml Introduction, see [this](https://github.com/Animosity/CraftIRC/wiki/Complete-idiot%27s-introduction-to-yaml)._
 
-## Plugin Configuration File
+## Plugin Configuration File [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Configurations)
 The configuration options of Chats are stored in the _**config.yml**_ file and looks like:
 ```YAML
 # Sets the auto-save options of persistent channels and chatters:
@@ -65,7 +65,7 @@ log:
   debug: false
 ```
 
-## Channel Configuration Files
+## Channel Configuration Files [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Configurations)
 All persistent channels are stored in the _**channels**_ folder. Each channel storage file name consists of the channel's _**full-name**_ concatenate with the YAML extension (_**.yml**_) and looks like:
 
 ```YAML
@@ -129,7 +129,7 @@ mutes:
 - "069a79f4-44e9-4726-a5be-fca90e38aaf5"
 ```
 
-## Chatter Configuration Files
+## Chatter Configuration Files [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Configurations)
 All chatters are stored in the _**chatters**_ folder. Each chatter storage file name consists of the chatter's _**unique-id**_ concatenate with the YAML extension (_**.yml**_) and looks like:
 
 ```YAML
