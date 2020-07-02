@@ -64,6 +64,7 @@ log:
   # Sets whether the plugin should log debug informations to the console: (Type: Boolean, Default: false)
   debug: false
 ```
+<br/>
 
 ## Channel Configuration Files [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Configurations)
 All persistent channels are stored in the _**channels**_ folder. Each channel storage file name consists of the channel's _**full-name**_ concatenate with the YAML extension (_**.yml**_) and looks like:
@@ -128,6 +129,7 @@ moderators:
 mutes:
 - "069a79f4-44e9-4726-a5be-fca90e38aaf5"
 ```
+<br/>
 
 ## Chatter Configuration Files [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Configurations)
 All chatters are stored in the _**chatters**_ folder. Each chatter storage file name consists of the chatter's _**unique-id**_ concatenate with the YAML extension (_**.yml**_) and looks like:
