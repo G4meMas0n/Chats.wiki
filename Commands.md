@@ -132,6 +132,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 * **Description:** Enables or disables social spying.
 * **Permissions:** `chats.use`, `chats.social-spy`
 * **Usage:** `/chats social-spy [<player> (on|off)]`
+<br/>
 
 ## Channel Commands [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Commands)
 
@@ -314,6 +315,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 * **Description:** Shows the members of a channel.
 * **Permissions:** `chats.channel`, `chats.view.who`
 * **Usage:** `/channel who <channel>`
+<br/>
 
 ## Player (Chatter) Commands [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Commands)
 
