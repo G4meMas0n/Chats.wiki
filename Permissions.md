@@ -27,20 +27,10 @@ chats.create
 
 ***
 
-> _Currently not implemented:_
-> ```
-> chats.create.unlimited
-> ```
-> * **Description:** Allows to create a unlimited count of new channels.
-
-***
-
-> Might be removed in the future:
-
 ```
-chats.create.limit
+chats.create.unlimited
 ```
-* **Description:** Limits the channel creation, that max one channel can be created.
+* **Description:** Allows to create a unlimited count of new channels.
 
 ***
 
@@ -124,12 +114,11 @@ chats.focus.persist.<channel>
 
 ## Force Permissions [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Permissions)
 
-> _Currently not implemented:_
-> ```
-> chats.force.exempt
-> ```
-> * **Description:** Allows to being exempt from forcings.
-> * **Note:** Players with this permission are not affected from the other force permissions.
+```
+chats.force.exempt
+```
+* **Description:** Allows to being exempt from forcings.
+* **Note:** Players with this permission are not affected from the other force permissions.
 
 ***
 
@@ -276,12 +265,11 @@ chats.ban
 
 ***
 
-> _Currently not implemented:_
-> ```
-> chats.ban.bypass
-> ```
-> * **Description:** Allows to bypass channel bans.
-> * **Note:** Players with this permission can join channels even when the player is banned from the channel.
+```
+chats.ban.bypass
+```
+* **Description:** Allows to bypass channel bans.
+* **Note:** Players with this permission can join channels even when the player is banned from the channel.
 
 ***
 
@@ -323,17 +311,16 @@ chats.kick.exempt
 ```
 chats.mute
 ```
-* **Description:** Allows to access the `/channel mute` command.
+* **Description:** Allows to access the `/channel mute` and `/channel unmute` command.
 * **Childrens:** `chats.channel`
 
 ***
 
-> _Currently not implemented:_
-> ```
-> chats.mute.bypass
-> ```
-> * **Description:** Allows to bypass channel mutes.
-> * **Note:** Players with this permission can speak in channels even when the player is muted in the channel.
+```
+chats.mute.bypass
+```
+* **Description:** Allows to bypass channel mutes.
+* **Note:** Players with this permission can speak in channels even when the player is muted in the channel.
 
 ***
 
@@ -353,24 +340,13 @@ chats.pardon
 * **Childrens:** `chats.channel`
 <br/>
 
-### Unmute Permissions:
-
-> _Might be moved to `chats.mute` in the future:_
-
-```
-chats.unmute
-```
-* **Description:** Allows to access the `/channel unmute` command.
-* **Childrens:** `chats.channel`
-<br/>
-
 ### Moderating Permissions:
 
 ```
 chats.moderate
 ```
 * **Description:** Allows to access moderating commands.
-* **Childrens:** `chats.ban`, `chats.broadcast`, `chats.kick`, `chats.mute`, `chats.pardon`, `chats.unmute`
+* **Childrens:** `chats.ban`, `chats.broadcast`, `chats.kick`, `chats.mute`, `chats.pardon`
 
 ***
 
@@ -464,6 +440,12 @@ chats.modify.type.distance
 <br/>
 
 ```
+chats.modify.type.moderator
+```
+* **Description:** Allows to modify the `moderators` of a channel
+<br/>
+
+```
 chats.modify.type.owner
 ```
 * **Description:** Allows to modify the `owner` of a channel.
@@ -485,7 +467,7 @@ chats.modify.type.short-name
 chats.modify.type.*
 ```
 * **Description:** Allows to modify the **all** types.
-* **Childrens:** `chats.modify.type.announce-format`, `chats.modify.type.broadcast-format`, `chats.modify.type.chat-format`, `chats.modify.type.color`, `chats.modify.type.cross-world`, `chats.modify.type.custom-format`, `chats.modify.type.distance`, `chats.modify.type.owner`, `chats.modify.type.password`, `chats.modify.type.short-name`
+* **Childrens:** `chats.modify.type.announce-format`, `chats.modify.type.broadcast-format`, `chats.modify.type.chat-format`, `chats.modify.type.color`, `chats.modify.type.cross-world`, `chats.modify.type.custom-format`, `chats.modify.type.distance`, `chats.modify.type.moderator`, `chats.modify.type.owner`, `chats.modify.type.password`, `chats.modify.type.short-name`
 
 ***
 
@@ -535,9 +517,9 @@ chats.msg.exempt.bypass
 
 ## Reload Permissions [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Permissions)
 
-'''
+```
 chats.reload
-'''
+```
 * **Description:** Allows to access the `/chats reload` command.
 * **Childrens:** `chats.use`
 
@@ -576,9 +558,9 @@ chats.reload.type.*
 
 ## Save Permissions [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Permissions)
 
-'''
+```
 chats.save
-'''
+```
 * **Description:** Allows to access the `/chats save` command.
 * **Childrens:** `chats.use`
 
@@ -713,7 +695,7 @@ chats.view.type.distance
 > _Might be renamed to 'chats.view.type.formats' in the future:_
 
 ```
-chats.view.type.format
+chats.view.type.formats
 ```
 * **Descripion:** Allows to view the `formats` of a channel.
 <br/>
@@ -758,7 +740,7 @@ chats.view.type.type
 chats.view.type.*
 ```
 * **Descripion:** Allows to view all info types of a channel.
-* **Childrens:** `chats.view.type.color`, `chats.view.type.cross-world`, `chats.view.type.distance`, `chats.view.type.format`, `chats.view.type.moderators`, `chats.view.type.mutes`, `chats.view.type.owner`, `chats.view.type.password`, `chats.view.type.short-name`, `chats.view.type.type`
+* **Childrens:** `chats.view.type.color`, `chats.view.type.cross-world`, `chats.view.type.distance`, `chats.view.type.formats`, `chats.view.type.moderators`, `chats.view.type.mutes`, `chats.view.type.owner`, `chats.view.type.password`, `chats.view.type.short-name`, `chats.view.type.type`
 
 ***
 
