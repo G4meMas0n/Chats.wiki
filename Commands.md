@@ -131,7 +131,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 * **Description:** Enables or disables social spying.
 * **Permissions:** `chats.use`, `chats.social-spy`
-* **Usage:** `/chats social-spy [<player> (on|off)]`
+* **Usage:** `/chats social-spy [(on|off) [<player>]]`
 <br/>
 
 ## Channel Commands [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Commands)
@@ -213,71 +213,49 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ***
 
 ```
-/channel moderator
-```
-* **Description:** Adds, lists or removes moderators from a channel.
-* **Permissions:** `chats.channel`, `chats.modify`, `chats.modify.type.moderators`
-* **Usage:** `/channel moderator <channel> (add|list|remove)`
-<br/>
-
-```
-/channel moderator <channel> add
-```
-* **Description:** Adds a moderator to a channel.
-* **Permissions:** `chats.channel`, `chats.modify`, `chats.modify.type.moderators`
-* **Usage:** `/channel moderator <channel> add <player>`
-<br/>
-
-```
-/channel moderator <channel> list
-```
-* **Description:** List moderators of a channel.
-* **Permissions:** `chats.channel`, `chats.modify`, `chats.modify.type.moderators`
-* **Usage:** `/channel moderator <channel> list`
-<br/>
-
-```
-/channel moderator <channel> remove
-```
-* **Description:** Removes a moderator from a channel.
-* **Permissions:** `chats.channel`, `chats.modify`, `chats.modify.type.moderators`
-* **Usage:** `/channel moderator <channel> remove <player>`
-
-***
-
-```
 /channel modify
 ```
 * **Description:** Modifies a channel.
 * **Permissions:** `chats.channel`, `chats.modify`
-* **Usage:** `/channel modify <channel> (remove|reset|set)`
+* **Usage:** `/channel modify <channel> <type> <modifier> [<value>]`
+* **Types:** `announce-format`, `broadcast-format`, `chat-format`, `color`, `cross-world`, `custom-format`, `distance`, `moderator`, `owner`, `password`, `short-name`
+* **Modifiers:** `add`, `remove`, `reset`, `set`
 <br/>
 
 ```
-/channel modify <channel> remove
+/channel modify <channel> moderator
 ```
-* **Description:** Removes a setting from a channel.
-* **Permissions:** `chats.channel`, `chats.modify`
-* **Usage:** `/channel modify <channel> remove <type>`
-* **Types:** `ànnounce-format`, `broadcast-format`, `chat-format`, `distance`, `owner`, `password`, `short-name`
+* **Description:** Adds and removes moderators of a channel.
+* **Permissions:** `chats.channel`, `chats.modify`, `chats.modify.type.moderator`
+* **Usage:** `/channel modify <channel> moderator (add|remove) <player>`
 <br/>
 
 ```
-/channel modify <channel> reset
+/channel modify <channel> <type> remove
 ```
-* **Description:** Resets a setting from a channel.
-* **Permissions:** `chats.channel`, `chats.modify`
-* **Usage:** `/channel modify <channel> reset <type>`
+* **Description:** Removes a setting of a channel.
+* **Permissions:** `chats.channel`, `chats.modify`, `chats.modify.type.<type>`
+* **Usage:** `/channel modify <channel> <type> remove`
+* **Types:** `announce-format`, `broadcast-format`, `chat-format`, `distance`, `owner`, `password`, `short-name`
+<br/>
+
+```
+/channel modify <channel> <type> reset
+```
+* **Description:** Resets a setting of a channel.
+* **Permissions:** `chats.channel`, `chats.modify`, `chats.modify.type.<type>`
+* **Usage:** `/channel modify <channel> <type> reset`
 * **Types:** `color`, `cross-world`, `custom-format`
 <br/>
 
 ```
-/channel modify <channel> set
+/channel modify <channel> <type> set
 ```
 * **Description:** Sets a setting of a channel.
-* **Permissions:** `chats.channel`, `chats.modify`
-* **Usage:** `/channel modify <channel> set <type> <value>`
+* **Permissions:** `chats.channel`, `chats.modify`, `chats.modify.type.<type>`
+* **Usage:** `/channel modify <channel> <type> set <value>`
 * **Types:** `announce-format`, `broadcast-format`, `chat-format`, `color`, `cross-world`, `custom-format`, `distance`, `owner`, `password`, `short-name`
+<br/>
 
 ***
 
@@ -304,7 +282,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 /channel unmute
 ```
 * **Description:** Unmutes a muted member in a channel.
-* **Permissions:** `chats.channel`, `chats.unmute`
+* **Permissions:** `chats.channel`, `chats.mute`
 * **Usage:** `/channel unmute <player> <channel>`
 
 ***
@@ -358,17 +336,16 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 /ignore
 ```
-* **Alieses:** `unignore`
-* **Description:** Ignores or unignores a player.
+* **Description:** Ignores a player.
 * **Permissions:** `chats.ignore`
-* **Usage:** `/ignore [<player>]`, `/unignore [<player>]`
+* **Usage:** `/ignore [<player>]`
 
 ***
 
 ```
 /msg
 ```
-* **Alieses:** `pm`, `tell`, `whisper`, `w`
+* **Aliases:** `pm`, `tell`, `whisper`, `w`
 * **Description:** Starts a conversation with or sends a private message to a player.
 * **Permissions:** `chats.msg`
 * **Usage:** `/msg <player> [<message>]`
@@ -382,3 +359,12 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 * **Description:** Starts a conversation with or sends a private message to your last conversation partner.
 * **Permissions:** `chats.msg`
 * **Usage:** `/reply [<message>]`
+
+***
+
+```
+/unignore
+```
+* **Description:** Unignores a player.
+* **Permissions:** `chats.ignore`
+* **Usage:** `/unignore [<player>]`
