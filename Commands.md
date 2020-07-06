@@ -255,7 +255,6 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 * **Permissions:** `chats.channel`, `chats.modify`, `chats.modify.type.<type>`
 * **Usage:** `/channel modify <channel> <type> set <value>`
 * **Types:** `announce-format`, `broadcast-format`, `chat-format`, `color`, `cross-world`, `custom-format`, `distance`, `owner`, `password`, `short-name`
-<br/>
 
 ***
 
