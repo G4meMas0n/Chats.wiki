@@ -1,4 +1,4 @@
-Command Shortcuts:
+### Command Shortcuts:
 * [General Commands](https://github.com/G4meMas0n/Chats/wiki/Commands#general-commands-top)
 * [Channel Commands](https://github.com/G4meMas0n/Chats/wiki/Commands#channel-commands-top)
 * [Player Commands](https://github.com/G4meMas0n/Chats/wiki/Commands#player-chatter-commands-top)
@@ -142,7 +142,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 * **Aliases:** `ch`
 * **Description:** Manages the channels.
 * **Permissions:** `chats.channel`
-* **Usage:** `/channel (ban|broadcast|create|delete|info|kick|list|moderator|modify|mute|pardon|unmute|who)`
+* **Usage:** `/channel (ban|broadcast|create|delete|info|kick|list|modify|mute|pardon|unmute|who)`
 
 ***
 
@@ -158,7 +158,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 /channel broadcast
 ```
-* **Aliases:** `bc`<br/>
+* **Aliases:** `bc`
 * **Description:** Broadcasts a message to a channel.
 * **Permissions:** `chats.channel`, `chats.broadcast`
 * **Usage:** `/channel broadcast <channel> <message>`
@@ -217,44 +217,34 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 * **Description:** Modifies a channel.
 * **Permissions:** `chats.channel`, `chats.modify`
-* **Usage:** `/channel modify <channel> <type> <modifier> [<value>]`
-* **Types:** `announce-format`, `broadcast-format`, `chat-format`, `color`, `cross-world`, `custom-format`, `distance`, `moderator`, `owner`, `password`, `short-name`
-* **Modifiers:** `add`, `remove`, `reset`, `set`
+* **Usage:** `/channel modify <channel> (remove|reset|set) <type> [<value>]`
 <br/>
 
 ```
-/channel modify <channel> moderator
-```
-* **Description:** Adds and removes moderators of a channel.
-* **Permissions:** `chats.channel`, `chats.modify`, `chats.modify.type.moderator`
-* **Usage:** `/channel modify <channel> moderator (add|remove) <player>`
-<br/>
-
-```
-/channel modify <channel> <type> remove
+/channel modify <channel> remove
 ```
 * **Description:** Removes a setting of a channel.
 * **Permissions:** `chats.channel`, `chats.modify`, `chats.modify.type.<type>`
-* **Usage:** `/channel modify <channel> <type> remove`
+* **Usage:** `/channel modify <channel> remove <type>`
 * **Types:** `announce-format`, `broadcast-format`, `chat-format`, `distance`, `owner`, `password`, `short-name`
 <br/>
 
 ```
-/channel modify <channel> <type> reset
+/channel modify <channel> reset
 ```
 * **Description:** Resets a setting of a channel.
 * **Permissions:** `chats.channel`, `chats.modify`, `chats.modify.type.<type>`
-* **Usage:** `/channel modify <channel> <type> reset`
-* **Types:** `color`, `cross-world`, `custom-format`
+* **Usage:** `/channel modify <channel> reset <type>`
+* **Types:** `color`, `cross-world`, `custom-format`, `verbose`
 <br/>
 
 ```
-/channel modify <channel> <type> set
+/channel modify <channel> set
 ```
 * **Description:** Sets a setting of a channel.
 * **Permissions:** `chats.channel`, `chats.modify`, `chats.modify.type.<type>`
-* **Usage:** `/channel modify <channel> <type> set <value>`
-* **Types:** `announce-format`, `broadcast-format`, `chat-format`, `color`, `cross-world`, `custom-format`, `distance`, `owner`, `password`, `short-name`
+* **Usage:** `/channel modify <channel> set <type> <value>`
+* **Types:** `announce-format`, `broadcast-format`, `chat-format`, `color`, `cross-world`, `custom-format`, `distance`, `owner`, `password`, `short-name`, `verbose`
 
 ***
 
