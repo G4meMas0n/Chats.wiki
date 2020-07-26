@@ -1,3 +1,7 @@
+_Picture comming soon..._
+
+***
+
 ## [Commands](https://github.com/G4meMas0n/Chats/wiki/Commands)
 * [General Commands](https://github.com/G4meMas0n/Chats/wiki/Commands#general-commands-top)
 * [Channel Commands](https://github.com/G4meMas0n/Chats/wiki/Commands#channel-commands-top)
