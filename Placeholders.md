@@ -24,7 +24,6 @@ These Placeholders are only available for the `chat-format` in the [Plugin Confi
 
 * `{message}`: Will be replaced with the senders message.
 * `{sender}`: Will be replaced with the senders display name.
-* `{sender-plain}` Will be replaced with the senders name.
 * `{world}`: Will be replaced with the senders world name.
 
 ### Placeholders only available with [Vault](https://www.spigotmc.org/resources/vault.34315/):
