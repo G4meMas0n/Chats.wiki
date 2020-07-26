@@ -305,6 +305,15 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ***
 
 ```
+/ignore
+```
+* **Description:** Ignores a player.
+* **Permissions:** `chats.ignore`
+* **Usage:** `/ignore [<player>]`
+
+***
+
+```
 /join
 ```
 * **Description:** Joins a new channel.
@@ -319,15 +328,6 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 * **Description:** Leaves a channel.
 * **Permissions:** `chats.leave`
 * **Usage:** `/leave <channel>`
-
-***
-
-```
-/ignore
-```
-* **Description:** Ignores a player.
-* **Permissions:** `chats.ignore`
-* **Usage:** `/ignore [<player>]`
 
 ***
 
