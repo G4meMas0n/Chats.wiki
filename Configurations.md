@@ -1,24 +1,31 @@
 Chats uses, like many other Plugins, various storage files in the YAML Format ([YAML Ain't Markup Language](http://yaml.org/), Version 1.1) to store persistent data. This includes:
 
-* [Plugin Configuration File](https://github.com/G4meMas0n/Chats/wiki/Configurations#plugin-configuration-file-top)
-* [Channel Configuration Files](https://github.com/G4meMas0n/Chats/wiki/Configurations#channel-configuration-files-top)
-* [Chatter Configuration Files](https://github.com/G4meMas0n/Chats/wiki/Configurations#chatter-configuration-files-top)
+* [Plugin Configuration](https://github.com/G4meMas0n/Chats/wiki/Configurations#plugin-configuration-file-top)
+* [Channel Configurations](https://github.com/G4meMas0n/Chats/wiki/Configurations#channel-configuration-files-top)
+* [Chatter Configurations](https://github.com/G4meMas0n/Chats/wiki/Configurations#chatter-configuration-files-top)
 
 It's important that you do not break the formatting while you are editing these storage files.<br/>
 
 _For a simple Yaml Introduction, see [this](https://github.com/Animosity/CraftIRC/wiki/Complete-idiot%27s-introduction-to-yaml)._
 
 ## Plugin Configuration File [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Configurations)
+
 The configuration options of Chats are stored in the _**config.yml**_ file and looks like:
 ```YAML
+##################################################
+# Chats - Plugin Configuration File              #
+#                                                #
+# Version: 1.0.0                                 #
+##################################################
+
 # Sets the auto-save options of persistent channels and chatters:
 auto-save:
   # Sets whether auto-save is enabled: (Type: Boolean, Default: true)
   # Note: When disabled, persistent channels and chatters will not automatically saved after an update.
   enabled: true
 
-  # Sets the delay after the persistent channel or chatter is saved after an update: (Type: Integer, Default: 60)
-  # Note: Will be ignored when auto-save option is disabled. (When enabled = false)
+  # Sets the delay in seconds after the persistent channel or chatter is saved after an update: (Type: Long, Default: 60)
+  # Note: Will be ignored when the auto-save option is disabled. (When enabled = false)
   delay: 60
 
 # Sets the default channel: (Type: String, Default: "Global")
@@ -28,7 +35,7 @@ default-channel: "Global"
 # Sets the default formats:
 format:
   # Sets the default announce format: (Type: String, Default: "{color}{message}")
-  # Note: Must include the {message} placheholder.
+  # Note: Must include the {message} placeholder.
   announce: "{color}{message}"
 
   # Sets the default broadcast format: (Type: String, Default: "{color}[{nick}][§aBroadcast§r{color}] {message}")
@@ -41,7 +48,17 @@ format:
 
   # Sets the conversation format: (Type: String, Default: "{color}{con-address} §r{con-partner}{color}: {message}")
   # Note: Must include the {con-address} and the {con-partner} placeholder.
-  conversation: "{color}{con-address} §r{con-partner}{color}: {message}"
+  conversation: "{color}{con-address} {con-partner}{color}: {message}"
+
+# Sets the inform options for joining chatters:
+inform:
+  # Sets whether a joining chatter will be informed about the currently focused channel: (Type: Boolean, Default: true)
+  # Note: When disabled no currently focused channel information will be sent.
+  enabled: true
+
+  # Sets the delay in ticks after the joining will be informed about the currently focused channel: (Type: Long, Default: 0)
+  # Note: Will be ignored when the inform option is disabled. (When enabled = false)
+  delay: 0
 
 # Sets the locale of the plugin: (Type: String, Default: "en")
 # Note: Locale names are of the form: "<language>[_<country>[_<variant>]]"
@@ -61,14 +78,21 @@ log:
     # Sets whether the chat should be logged to a log file: (Type: Boolean, Default: true)
     to-file: true
 
-  # Sets whether the plugin should log debug informations to the console: (Type: Boolean, Default: false)
+  # Sets whether the plugin should log debug information's to the console: (Type: Boolean, Default: false)
   debug: false
 ```
 
 ## Channel Configuration Files [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Configurations)
+
 All persistent channels are stored in the _**channels**_ folder. Each channel storage file name consists of the channel's _**full-name**_ concatenate with the YAML extension (_**.yml**_) and looks like:
 
 ```YAML
+##################################################
+# Chats - Example Channel Configuration File:    #
+#                                                #
+# Version: 1.0.0                                 #
+##################################################
+
 # Sets the full-name of the channel: (Type: String)
 # Note: Must be equal to the file name without extension. (Correct file name: Global.yml)
 full-name: "Global"
@@ -89,9 +113,13 @@ password: ""
 # Note: A value <= 0 removes the distance.
 distance: -1
 
-# Sets whether the channels chat is cross over multiple worlds: (Type: Boolean, Default: true)
+# Sets whether the channel chat is cross over multiple worlds: (Type: Boolean, Default: true)
 # Note: Will be ignored when the channel has a distance. (When distance > 0)
 cross-world: true
+
+# Sets whether the channel will announce channel joins and leaves: (Type: Boolean, Default: true)
+# Note: When disabled no join and leave announces will be sent event when the join and/or leave is not silent.
+verbose: true
 
 # Sets the various formats options of the channel:
 format:
@@ -118,21 +146,23 @@ format:
 # Note: Each entry must be equal to the unique-id of an existing chatter.
 bans: []
 
-# Sets the chatters that are moderators of the channel: (Type: String Array, Default: [])
-# Note: Each entry must be equal to the unique-id of an existing chatter.
-moderators:
-- "5bf0e102-29b2-4345-acf4-644a06e62f09"
-
 # Sets the chatters that are muted in this channel: (Type: String Array, Default: [])
 # Note: Each entry must be equal to the unique-id of an existing chatter.
 mutes:
-- "069a79f4-44e9-4726-a5be-fca90e38aaf5"
+- "5bf0e102-29b2-4345-acf4-644a06e62f09"
 ```
 
 ## Chatter Configuration Files [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Configurations)
+
 All chatters are stored in the _**chatters**_ folder. Each chatter storage file name consists of the chatter's _**unique-id**_ concatenate with the YAML extension (_**.yml**_) and looks like:
 
 ```YAML
+##################################################
+# Chats - Example Chatter Configuration File:    #
+#                                                #
+# Version: 1.0.0                                 #
+##################################################
+
 # Sets the uniqueId of the chatter: (Type: String)
 # Note: Must be equal to the file name without extension. (Correct file name: 5bf0e102-29b2-4345-acf4-644a06e62f09.yml)
 uuid: "5bf0e102-29b2-4345-acf4-644a06e62f09"
