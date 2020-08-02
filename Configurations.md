@@ -175,14 +175,14 @@ last:
   # Sets the last time, from the epoch January 1, 1970 UTC, the player has played in milliseconds: (Type: Long)
   played: 1577833200000
 
+# Sets the focused channel of the chatter: (Type: String, Default: "")
+# Note: Must be equal to the full-name of an existing persistent channel.
+focus: "Global"
+
 # Sets the channel the chatter has joined: (Type: String Array, Default: [])
 # Note: Each entry must equal to the full-name of an existing persistent channel.
 channels:
 - "Global"
-
-# Sets the focused channel of the chatter: (Type: String, Default: "")
-# Note: Must be equal to the full-name of an existing persistent channel.
-focus: "Global"
 
 # Sets whether the chatter is muted: (Type: Boolean, Default: false)
 muted: false
