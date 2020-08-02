@@ -106,14 +106,6 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 * **Description:** Saves all chatters or a specific chatter.
 * **Permissions:** `chats.use`, `chats.save`, `chats.save.type.chatter`
 * **Usage:** `/chats save chatter [<player>]`
-<br/>
-
-```
-/chats save config
-```
-* **Description:** Saves the plugin configuration.
-* **Permissions:** `chats.use`, `chats.save`, `chats.save.type.config`
-* **Usage:** `/chats save config`
 
 ***
 
@@ -170,8 +162,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 * **Description:** Creates a new standard channel or a new channel of the specified type.
 * **Permissions:** `chats.channel`, `chats.create`
-* **Usage:** `/channel create <full-name> [<type>]`
-* **Types:** `persist`, `standard`
+* **Usage:** `/channel create <full-name> (persist|standard)`
 
 ***
 
@@ -207,8 +198,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 * **Description:** Lists all available channels.
 * **Permissions:** `chats.channel`, `chats.list`
-* **Usage:** `/channel list [<type>]`
-* **Types:** `conversation`, `persist`, `standard`
+* **Usage:** `/channel list [(conversation|persist|standard)]`
 
 ***
 
@@ -307,7 +297,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 /ignore
 ```
-* **Description:** Ignores a player.
+* **Description:** Ignores a player or list all ignored players.
 * **Permissions:** `chats.ignore`
 * **Usage:** `/ignore [<player>]`
 
@@ -354,6 +344,6 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 /unignore
 ```
-* **Description:** Unignores a player.
+* **Description:** Unignores a player or list all ignored players.
 * **Permissions:** `chats.ignore`
 * **Usage:** `/unignore [<player>]`
