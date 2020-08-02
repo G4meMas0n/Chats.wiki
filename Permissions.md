@@ -94,16 +94,10 @@ chats.save.type.chatter
 <br/>
 
 ```
-chats.save.type.config
-```
-* **Description:** Allows to save the plugin configuration.
-<br/>
-
-```
 chats.save.type.*
 ```
 * **Description:** Allows to save all types.
-* **Childrens:** `chats.save.type.all`, `chats.save.type.channel`, `chats.save.type.chatter`, `chats.save.type.config`
+* **Childrens:** `chats.save.type.all`, `chats.save.type.channel`, `chats.save.type.chatter`
 
 ***
 
