@@ -13,7 +13,16 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 * **Description:** The main plugin command.
 * **Permission:** `chats.use`
-* **Usage:** `/chats (help|version|reload|save|cleanup|social-spy)`
+* **Usage:** `/chats (cleanup|help|reload|reset|save|social-spy|version)`
+
+***
+
+```
+/chats cleanup
+```
+* **Description:** Cleans up old chatter storage files.
+* **Permissions:** `chats.use`, `chats.cleanup`
+* **Usage:** `/chats cleanup <days>`
 
 ***
 
@@ -23,15 +32,6 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 * **Description:** Shows a list of available commands or the help of a command.
 * **Permissions:** `chats.use`, `chats.help`
 * **Usage:** `/chats help [<command>]`
-
-***
-
-```
-/chats version
-```
-* **Description:** Shows the version of this plugin.
-* **Permissions:** `chats.use`, `chats.version`
-* **Usage:** `/chats version`
 
 ***
 
@@ -77,6 +77,15 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ***
 
 ```
+/chats reset
+```
+* **Description:** Resets a storage file of a player.
+* **Permissions:** `chats.use`, `chats.reset`
+* **Usage:** `/chats reset <player>`
+
+***
+
+```
 /chats save
 ```
 * **Description:** Saves this plugin.
@@ -110,20 +119,20 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ***
 
 ```
-/chats cleanup
-```
-* **Description:** Cleans up old chatter storage files.
-* **Permissions:** `chats.use`, `chats.cleanup`
-* **Usage:** `/chats cleanup <days>`
-
-***
-
-```
 /chats social-spy
 ```
 * **Description:** Enables or disables social spying.
 * **Permissions:** `chats.use`, `chats.social-spy`
 * **Usage:** `/chats social-spy [(on|off) [<player>]]`
+
+***
+
+```
+/chats version
+```
+* **Description:** Shows the version of this plugin.
+* **Permissions:** `chats.use`, `chats.version`
+* **Usage:** `/chats version`
 <br/>
 
 ## Channel Commands [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Commands)
