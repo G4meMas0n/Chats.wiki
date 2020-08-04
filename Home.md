@@ -13,5 +13,6 @@ Chats is a Bukkit/Spigot Plugin that provides a channel based Minecraft chat, wi
 * [Home](https://github.com/G4meMas0n/Chats/wiki)
 * [Commands](https://github.com/G4meMas0n/Chats/wiki/Commands)
 * [Configurations](https://github.com/G4meMas0n/Chats/wiki/Configurations)
+* [Localization](https://github.com/G4meMas0n/Chats/wiki/Localization)
 * [Permissions](https://github.com/G4meMas0n/Chats/wiki/Permissions)
 * [Placeholders](https://github.com/G4meMas0n/Chats/wiki/Placeholders)
