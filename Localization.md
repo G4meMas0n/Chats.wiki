@@ -16,6 +16,7 @@ _Please make sure to update the `locale` option in the Chats Configuration to th
 <!--
 _If you want to submit your defined locale to improve the translations of Chats, you can submit your locales [here](https://github.com/G4meMas0n/Chats/issues)._
 -->
+<br/>
 
 ## Customizing
 It is also possible to use these translation files to define your own custom messages. This gives you the ability to customize messages and/or to color scheme messages, for a more customized feel. You can find the lastest translation files [here](https://github.com/G4meMas0n/Chats/tree/release/Chats/src/main/resources/resources), to place it into a `resources` folder in your Chats directory.
