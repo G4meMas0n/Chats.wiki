@@ -12,12 +12,14 @@ These Placeholders are available for all three channel formats `announce-format`
 * `{color}`: Will be replaced with the channels color code.
 * `{name}`: Will be replaced with the channels full-name.
 * `{nick}`: Will be replaced with the channels short-name.
+<br/>
 
 ## Conversation Placeholders [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Placeholders)
 These Placeholders are only available for the `conversation-format` in the [Plugin Configuration](https://github.com/G4meMas0n/Chats/wiki/Configurations#plugin-configuration-file-top).
 
 * `{con-address}`: Will be replaced with the conversation address. ("To" or "From")
 * `{con-partner}`: Will be replaced with the partners/senders display name.
+<br/>
 
 ## Sender Placeholders [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Placeholders)
 These Placeholders are only available for the `chat-format` in the [Plugin Configuration](https://github.com/G4meMas0n/Chats/wiki/Configurations#plugin-configuration-file-top) and the [Channel Configurations](https://github.com/G4meMas0n/Chats/wiki/Configurations#channel-configuration-files-top).
