@@ -81,6 +81,7 @@ log:
   # Sets whether the plugin should log debug information's to the console: (Type: Boolean, Default: false)
   debug: false
 ```
+<br/>
 
 ## Channel Configuration Files [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Configurations)
 
@@ -151,6 +152,7 @@ bans: []
 mutes:
 - "5bf0e102-29b2-4345-acf4-644a06e62f09"
 ```
+<br/>
 
 ## Chatter Configuration Files [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Configurations)
 
