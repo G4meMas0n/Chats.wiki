@@ -14,17 +14,17 @@ chats.use
 ***
 
 ```
-chats.help
+chats.cleanup
 ```
-* **Description:** Allows to access the `/chats help` command.
+* **Description:** Allows to access the `/chats cleanup` command.
 * **Childrens:** `chats.use`
 
 ***
 
 ```
-chats.version
+chats.help
 ```
-* **Description:** Allows to access the `/chats version` command.
+* **Description:** Allows to access the `/chats help` command.
 * **Childrens:** `chats.use`
 
 ***
@@ -69,6 +69,14 @@ chats.reload.type.*
 ***
 
 ```
+chats.reset
+```
+* **Description:** Allows to access the `/chats reset` command.
+* **Childrens:** `chats.use`
+
+***
+
+```
 chats.save
 ```
 * **Description:** Allows to access the `/chats save` command.
@@ -102,14 +110,6 @@ chats.save.type.*
 ***
 
 ```
-chats.cleanup
-```
-* **Description:** Allows to access the `/chats cleanup` command.
-* **Childrens:** `chats.use`
-
-***
-
-```
 chats.social-spy
 ```
 * **Description:** Allows to access the `/chats social-spy` command.
@@ -121,6 +121,14 @@ chats.social-spy.exempt
 ```
 * **Description:** Allows to being exempt from social-spies.
 * **Note:** Players with this permission gets not social-spied.
+
+***
+
+```
+chats.version
+```
+* **Description:** Allows to access the `/chats version` command.
+* **Childrens:** `chats.use`
 <br/>
 
 ## Channel Permissions [(TOP)](https://github.com/G4meMas0n/Chats/wiki/Permissions)
