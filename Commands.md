@@ -12,7 +12,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 /chats
 ```
 * **Description:** The main plugin command.
-* **Permission:** `chats.use`
+* **Permissions:** `chats.use`
 * **Usage:** `/chats (cleanup|help|reload|reset|save|social-spy|version)`
 
 ***
